@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<!DOCTYPE search SYSTEM "behaviorsearch.dtd">
+<search>
+<bsearchVersionNumber>1.10</bsearchVersionNumber>
+<modelInfo>
+<modelFile>Climate Change - lab3.nlogo</modelFile>
+<modelSetupCommands>setup</modelSetupCommands>
+<modelStepCommands>go</modelStepCommands>
+<modelStopCondition></modelStopCondition>
+<modelStepLimit>20000</modelStepLimit>
+<modelMetricReporter>abs (temperature - 30) + initial-co2 / 100</modelMetricReporter>
+<modelMeasureIf>ticks &gt;= 10000</modelMeasureIf>
+</modelInfo>
+<fitnessInfo>
+<fitnessMinimized>true</fitnessMinimized>
+<fitnessCollecting>MEAN_ACROSS_STEPS</fitnessCollecting>
+<fitnessSamplingReplications>3</fitnessSamplingReplications>
+<fitnessCombineReplications>MEAN</fitnessCombineReplications>
+</fitnessInfo>
+<searchSpace>
+<paramSpec>["sun-brightness" [0.2 0.2 3.0]]</paramSpec>
+<paramSpec>["albedo" [0 0.05 1]]</paramSpec>
+<paramSpec>["initial-clouds" [0 1 10]]</paramSpec>
+<paramSpec>["cloud-ir-reflect" [0 5 100]]</paramSpec>
+<paramSpec>["initial-co2" [0 25 200]]</paramSpec>
+<paramSpec>["day-cycle?" false]</paramSpec>
+<paramSpec>["day-length" 1000]</paramSpec>
+</searchSpace>
+<searchMethod type="RandomSearch">
+</searchMethod>
+<chromosomeRepresentation type="GrayBinaryChromosome"/>
+<caching>true</caching>
+<evaluationLimit>900</evaluationLimit>
+<bestCheckingNumReplications>5</bestCheckingNumReplications>
+</search>

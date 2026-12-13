@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<!DOCTYPE search SYSTEM "behaviorsearch.dtd">
+<search>
+<bsearchVersionNumber>1.10</bsearchVersionNumber>
+<modelInfo>
+<modelFile>Traffic Grid - lab3.nlogo</modelFile>
+<modelSetupCommands>setup</modelSetupCommands>
+<modelStepCommands>go</modelStepCommands>
+<modelStopCondition></modelStopCondition>
+<modelStepLimit>5000</modelStepLimit>
+<modelMetricReporter>sum [speed] of turtles</modelMetricReporter>
+<modelMeasureIf>ticks &gt;= 1000</modelMeasureIf>
+</modelInfo>
+<fitnessInfo>
+<fitnessMinimized>false</fitnessMinimized>
+<fitnessCollecting>MEAN_ACROSS_STEPS</fitnessCollecting>
+<fitnessSamplingReplications>3</fitnessSamplingReplications>
+<fitnessCombineReplications>MEAN</fitnessCombineReplications>
+</fitnessInfo>
+<searchSpace>
+<paramSpec>["num-cars" [50 10 340]]</paramSpec>
+<paramSpec>["ticks-per-cycle" [5 1 60]]</paramSpec>
+<paramSpec>["speed-limit" [0.1 0.1 1.0]]</paramSpec>
+<paramSpec>["yellow-time" [0 1 10]]</paramSpec>
+<paramSpec>["bad-drivers" [0 5 100]]</paramSpec>
+<paramSpec>["rain?" true false]</paramSpec>
+<paramSpec>["rain-effect" [10 5 80]]</paramSpec>
+<paramSpec>["grid-size-x" 5]</paramSpec>
+<paramSpec>["grid-size-y" 5]</paramSpec>
+<paramSpec>["power?" true]</paramSpec>
+<paramSpec>["current-phase" 0]</paramSpec>
+<paramSpec>["current-auto?" true]</paramSpec>
+</searchSpace>
+<searchMethod type="RandomSearch">
+</searchMethod>
+<chromosomeRepresentation type="GrayBinaryChromosome"/>
+<caching>true</caching>
+<evaluationLimit>900</evaluationLimit>
+<bestCheckingNumReplications>5</bestCheckingNumReplications>
+</search>
